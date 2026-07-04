@@ -1,0 +1,18 @@
+.resume-container {
+    border: 4px;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.download-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}

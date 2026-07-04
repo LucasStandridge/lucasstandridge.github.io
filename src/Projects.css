@@ -1,0 +1,19 @@
+.project-card {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.project-img {
+  width: 400px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.project-info a {
+  color: blue;
+  font-weight: 600;
+}
